@@ -1,1 +1,15 @@
 ma_quy_tac,cde,chieu,nguong,hanh_dong,muc_do,owner,sla_khoanh_vung_gio,bao_cho
+DQ-R01,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 dòng giá < 0 mỗi lần chạy,cach_ly,2,Trưởng khối Tài chính,24,Chuyên viên kiểm soát doanh thu
+DQ-R02,chuyen_di.gia_cuoc_vnd,Chính xác,"0 dòng có giá từ 1 đến 999 đồng, hoặc giá 0 không có mã khuyến mãi, mỗi lần chạy",chan,1,Trưởng khối Tài chính,4,Giám đốc Kinh doanh; nhóm Khoa học dữ liệu
+DQ-R03,chuyen_di.trang_thai,Hợp lệ,"0 dòng ngoài {hoan_thanh, huy} mỗi lần chạy",chan,1,Giám đốc Vận hành,4,Giám đốc Kinh doanh; Data Engineering
+DQ-R04,chuyen_di.trang_thai,Nhất quán,0 chuyến hoàn thành thiếu thanh toán thanh_cong mỗi lần chạy,canh_bao,2,Giám đốc Vận hành,24,Kế toán trưởng
+DQ-R05,chuyen_di.tai_xe_id,Đầy đủ,0 dòng thiếu tai_xe_id mỗi lần chạy,cach_ly,2,Trưởng phòng Quản lý tài xế,24,nhóm Khoa học dữ liệu
+DQ-R06,chuyen_di.tai_xe_id,Duy nhất,0 dòng có mã không theo mẫu TX + 4 chữ số mỗi lần chạy,cach_ly,2,Trưởng phòng Quản lý tài xế,24,nhóm Khoa học dữ liệu
+DQ-R07,chuyen_di.chuyen_id,Duy nhất,0 dòng thừa (mã chuyến lặp) mỗi lần chạy,cach_ly,2,Giám đốc Vận hành,24,Giám đốc Kinh doanh
+DQ-R08,chuyen_di.kenh,Hợp lệ,"0 dòng ngoài {ung_dung, doi_tac, doanh_nghiep} mỗi lần chạy",cach_ly,2,Giám đốc Kinh doanh,24,Trưởng nhóm Marketing
+DQ-R09,thanh_toan.don_vi,Hợp lệ,0 dòng don_vi khác 'VND' mỗi lần chạy,chan,1,Kế toán trưởng,4,Trưởng khối Tài chính; Giám đốc Kinh doanh
+DQ-R10,thanh_toan.so_tien,Nhất quán,0 dòng so_tien khác gia_cuoc_vnd mỗi lần chạy,cach_ly,2,Kế toán trưởng,24,Trưởng khối Tài chính
+DQ-R11,chuyen_di.ket_thuc_luc,Nhất quán,0 dòng ket_thuc_luc trước dat_luc mỗi lần chạy,canh_bao,3,Giám đốc Vận hành,72,nhóm Khoa học dữ liệu
+DQ-R12,chuyen_di.ghi_nhan_luc,Kịp thời,0 dòng trễ quá 2 giờ mỗi lần chạy,canh_bao,3,Giám đốc Vận hành,72,Data Engineering
+DQ-R13,chuyen_di.ket_thuc_luc,Hợp lệ,0 dòng ket_thuc_luc sau :ngay_trich hoặc sau ghi_nhan_luc mỗi lần chạy,cach_ly,2,Giám đốc Vận hành,24,Giám đốc Kinh doanh; nhóm Khoa học dữ liệu
+DQ-R14,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 dòng thiếu gia_cuoc_vnd mỗi lần chạy,cach_ly,2,Trưởng khối Tài chính,24,Chuyên viên kiểm soát doanh thu
