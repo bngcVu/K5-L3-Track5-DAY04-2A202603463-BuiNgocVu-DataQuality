@@ -4,7 +4,7 @@
 > Skill 3 nháp, nhóm duyệt. Mỗi lần "vì sao" dẫn một dữ kiện trong danh sách, ví dụ "(D2)". Thiếu dữ kiện thì dừng và ghi **Cần hỏi thêm:**, không bịa.
 > Nhánh xương cá chọn một trong: con người, quy trình, hệ thống, dữ liệu đầu vào, đo lường, môi trường.
 > Owner là chức danh nghiệp vụ trong `references/owners.md`, không phải Data Engineering hay IT.
-> Bản nháp do Claude Code (Sonnet 5.5) viết theo skill `caseco-dq-incident` từ kết quả `profile.py` và `python3 -m labkit --chay-luat`; chờ nhóm duyệt.
+> Claude Code (Sonnet 5.5) nháp theo skill `caseco-dq-incident` từ kết quả `profile.py` và `python3 -m labkit --chay-luat`; @bngcVu duyệt ngày 2026-12-03. Sự cố vẫn "đang xử lý" vì nguyên nhân gốc còn tạm, chờ trả lời các câu ở **Cần hỏi thêm**.
 
 ### DQ-1 · Thanh toán đối tác HK02 ghi theo nghìn đồng, doanh thu kênh đối tác hụt
 

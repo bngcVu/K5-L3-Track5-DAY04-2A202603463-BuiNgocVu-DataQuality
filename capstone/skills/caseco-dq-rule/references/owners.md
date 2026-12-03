@@ -1,6 +1,6 @@
 # Owner theo CDE · điền từ RACI Ngày 2 và catalog Ngày 3 của nhóm
 
-> Bản nháp do Claude Code (Sonnet 5.5) đề xuất, chờ nhóm đối chiếu với RACI Ngày 2 và catalog Ngày 3 rồi xác nhận.
+> Claude Code (Sonnet 5.5) đề xuất; @bngcVu duyệt ngày 2026-12-03. Repo này không có RACI Ngày 2 và catalog Ngày 3, nên bảng được đối chiếu với tài liệu khóa học (Trưởng khối Tài chính là owner `gia_cuoc_vnd` trong `bo-thuc-hanh/skill-mau/caseco-dq-rule/references/vi-du.md`) và khớp với `sla.csv`, `quy-tac-cde.md`.
 > Owner là chức danh nghiệp vụ chịu trách nhiệm về ý nghĩa và cách dùng dữ liệu; Data Engineering chỉ là custodian.
 > Trợ lý AI dùng skill `caseco-dq-rule` chỉ chép owner từ bảng này, không tự chọn owner cho CDE khác.
 

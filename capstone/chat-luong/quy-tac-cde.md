@@ -23,7 +23,7 @@
 | Khi trượt | Mở sự cố mức 2, báo Chuyên viên kiểm soát doanh thu |
 | Phục vụ quyết định | Tổng doanh thu ngày trên dashboard Giám đốc Kinh doanh; giá trung bình của tài xế (bước 04) |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cách ly
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cách ly
 
 Ghi chú: Tuần 48: 2 dòng (-103000, -145000).
 
@@ -39,7 +39,7 @@ Ghi chú: Tuần 48: 2 dòng (-103000, -145000).
 | Khi trượt | Mở sự cố mức 1, báo Giám đốc Kinh doanh; nhóm Khoa học dữ liệu |
 | Phục vụ quyết định | Doanh thu theo kênh; đặc trưng gia_tb_vnd của mô hình chấm điểm tài xế |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** chặn
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** chặn
 
 Ghi chú: Tuần 48: 4 dòng của đối tác HK02 (26, 90, 105, 107). Ba chuyến giá 0 có FREE100 không bị tính: tránh báo động giả.
 
@@ -55,7 +55,7 @@ Ghi chú: Tuần 48: 4 dòng của đối tác HK02 (26, 90, 105, 107). Ba chuy�
 | Khi trượt | Mở sự cố mức 1, báo Giám đốc Kinh doanh; Data Engineering |
 | Phục vụ quyết định | Số chuyến và doanh thu theo kênh (bước 01 lọc đúng chữ 'hoan_thanh'); tỷ lệ hủy của tài xế |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** chặn
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** chặn
 
 Ghi chú: Tuần 48: 3 dòng 'hoan thanh' (thiếu gạch dưới) biến mất khỏi doanh thu.
 
@@ -71,7 +71,7 @@ Ghi chú: Tuần 48: 3 dòng 'hoan thanh' (thiếu gạch dưới) biến mất 
 | Khi trượt | Mở sự cố mức 2, báo Kế toán trưởng |
 | Phục vụ quyết định | Đối soát doanh thu với số tiền thực thu |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cảnh báo
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cảnh báo
 
 Ghi chú: Tuần 48: 6 chuyến, đều là chuyến thiếu giá cước (trùng DQ-R14). Chỉ cảnh báo vì thanh toán có thể về muộn.
 
@@ -87,7 +87,7 @@ Ghi chú: Tuần 48: 6 chuyến, đều là chuyến thiếu giá cước (trùn
 | Khi trượt | Mở sự cố mức 2, báo nhóm Khoa học dữ liệu |
 | Phục vụ quyết định | Đặc trưng tài xế (bước 04 bỏ dòng tai_xe_id trống) và thưởng tuần |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cách ly
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cách ly
 
 Ghi chú: Tuần 48: 4 chuyến hoàn thành thiếu tài xế.
 
@@ -103,7 +103,7 @@ Ghi chú: Tuần 48: 4 chuyến hoàn thành thiếu tài xế.
 | Khi trượt | Mở sự cố mức 2, báo nhóm Khoa học dữ liệu |
 | Phục vụ quyết định | Số chuyến và xếp hạng tài xế (một người bị tách thành hai mã) |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cách ly
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cách ly
 
 Ghi chú: Tuần 48: 5 dòng TX0023-B, TX0041-B.
 
@@ -119,7 +119,7 @@ Ghi chú: Tuần 48: 5 dòng TX0023-B, TX0041-B.
 | Khi trượt | Mở sự cố mức 2, báo Giám đốc Kinh doanh |
 | Phục vụ quyết định | Số chuyến và doanh thu (chuyến lặp bị đếm hai lần) |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cách ly
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cách ly
 
 Ghi chú: Tuần 48: 3 dòng thừa.
 
@@ -135,7 +135,7 @@ Ghi chú: Tuần 48: 3 dòng thừa.
 | Khi trượt | Mở sự cố mức 2, báo Trưởng nhóm Marketing |
 | Phục vụ quyết định | Doanh thu theo kênh (kênh lạ 'Doi tac', 'app' tách thành dòng riêng trên dashboard) |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cách ly
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cách ly
 
 Ghi chú: Tuần 48: 5 dòng.
 
@@ -151,7 +151,7 @@ Ghi chú: Tuần 48: 5 dòng.
 | Khi trượt | Mở sự cố mức 1, báo Trưởng khối Tài chính; Giám đốc Kinh doanh |
 | Phục vụ quyết định | Doanh thu theo kênh (bước 03 cộng so_tien mà không đọc don_vi) |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** chặn
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** chặn
 
 Ghi chú: Tuần 48: 15 thanh toán 'nghin_VND', đều của đối tác HK02.
 
@@ -167,7 +167,7 @@ Ghi chú: Tuần 48: 15 thanh toán 'nghin_VND', đều của đối tác HK02.
 | Khi trượt | Mở sự cố mức 2, báo Trưởng khối Tài chính |
 | Phục vụ quyết định | Đối soát thu chi; doanh thu theo kênh |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cách ly
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cách ly
 
 Ghi chú: Tuần 48: 3 dòng lệch 10.000–19.000 đồng.
 
@@ -183,7 +183,7 @@ Ghi chú: Tuần 48: 3 dòng lệch 10.000–19.000 đồng.
 | Khi trượt | Mở sự cố mức 3, báo nhóm Khoa học dữ liệu |
 | Phục vụ quyết định | Thời lượng chuyến; ngày ghi doanh thu |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cảnh báo
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cảnh báo
 
 Ghi chú: Tuần 48: 4 dòng.
 
@@ -199,7 +199,7 @@ Ghi chú: Tuần 48: 4 dòng.
 | Khi trượt | Mở sự cố mức 3, báo Data Engineering |
 | Phục vụ quyết định | Doanh thu ngày chạy lúc 06:00 (chuyến vào kho trễ bị thiếu ở ngày của nó) |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cảnh báo
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cảnh báo
 
 Ghi chú: Tuần 48: 18 chuyến của ngày 25/11 vào kho trễ 26–48 giờ.
 
@@ -215,7 +215,7 @@ Ghi chú: Tuần 48: 18 chuyến của ngày 25/11 vào kho trễ 26–48 giờ.
 | Khi trượt | Mở sự cố mức 2, báo Giám đốc Kinh doanh; nhóm Khoa học dữ liệu |
 | Phục vụ quyết định | Ngày doanh thu (tạo ngày giả 29/12); đặc trưng chuyen_cuoi_luc |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cách ly
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cách ly
 
 Ghi chú: Tuần 48: 2 dòng ngày 2026-12-29.
 
@@ -231,6 +231,6 @@ Ghi chú: Tuần 48: 2 dòng ngày 2026-12-29.
 | Khi trượt | Mở sự cố mức 2, báo Chuyên viên kiểm soát doanh thu |
 | Phục vụ quyết định | Doanh thu theo kênh; giá trung bình của tài xế |
 
-**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; ngưỡng và owner chờ nhóm duyệt · **Hành động khi trượt:** cách ly
+**Nguồn:** Claude Code (Sonnet 5.5) nháp ngưỡng, cách đo và SQL; @bngcVu duyệt ngưỡng và owner ngày 2026-12-03, không chỉnh · **Hành động khi trượt:** cách ly
 
 Ghi chú: Tuần 48: 6 chuyến hoàn thành thiếu giá.
